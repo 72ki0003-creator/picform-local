@@ -1,0 +1,9 @@
+# 解析結果・ログ・写真はリポジトリに入れない
+results/
+test_images/
+backup/
+*_log.txt
+env_report.txt
+__pycache__/
+*.pyc
+.DS_Store
